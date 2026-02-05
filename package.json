@@ -1,0 +1,24 @@
+{
+  "name": "lab4_stefan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StefanT2024/lab4_Stefan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/StefanT2024/lab4_Stefan/issues"
+  },
+  "homepage": "https://github.com/StefanT2024/lab4_Stefan#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
