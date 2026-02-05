@@ -4,7 +4,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get('/',(req, res) => {
-	res.send("Hello from Node + Express");
+	res.send("Hello from Hello Branch");
 });
 
 app.get('/api/health',(req, res) => {
